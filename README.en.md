@@ -6,7 +6,7 @@
 
 ### Free AI / API (47)
 
-- [100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/168) `已核实 · 限时 500M 至 12-03` — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 500M Token，持续 7 天，到 20… · 11-27
+- [100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/157) `已核实 · 限时 500M 至 12-03` — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 500M Token，持续 7 天，到 20… · 11-27
 - [Inferbase 免费档：每月 5000 次请求，但藏着每日上限，先看清再用](https://www.aiworkhard.com/a/150) `已核实` — 托管推理平台，官方计费文档写明 Free 档 $0、每月含 5000 次请求。数字是真的，但免费强度被一套日限压着，实际能用的比字面少，先看清口径再决定用不用。 · 11-23
 - [One AI API Key：注册送 $10 额度，全模型可用，另有免费通道](https://www.aiworkhard.com/a/149) `已核实` — 独立小网关 oneaiapikey.com，官方文档写明：Google 账号注册，新账号一次性送 $10 额度，可抵扣站内全部模型，包括付费款。 · 11-23
 - [AnyAPI.ai 免费档：每天 10 万 AnyTokens，免绑卡，注意计价口径](https://www.aiworkhard.com/a/148) `已核实` — 聚合接口站，一个 Key 调用多家模型。官网定价页明确写了 Free 档 $0/月、每天 100K AnyTokens、免绑卡。 · 11-23
