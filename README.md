@@ -4,10 +4,13 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **47** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **50** 条
 
-### 免费AI/API大全（47 条）
+### 免费AI/API大全（50 条）
 
+- [CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164) `已核实 · 免费开放` — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Arena 今天刚向所有人开放：连上 Git… · 11-30
+- [MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163) `已核实 · 模板免费` — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画面布局、时间轴、转场、音效编排、可替换内… · 11-30
+- [Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160) `已核实 · 免费档仅 50 积分` — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $200/月 Power 档的月额度。普通… · 11-30
 - [100milionseek 免费 API 再升级：1T 里程碑达成，每天 500M Token 到 12 月 3 日](https://www.aiworkhard.com/a/157) `已核实 · 限时 500M 至 12-03` — 100milionseek（1亿寻宝）的 DeepSeek 免费 API 出了新变化：服务总量冲到 1T 里程碑，所有账号每天额度提到 500M Token，持续 7 天，到 20… · 11-27
 - [Inferbase 免费档：每月 5000 次请求，但藏着每日上限，先看清再用](https://www.aiworkhard.com/a/150) `已核实` — 托管推理平台，官方计费文档写明 Free 档 $0、每月含 5000 次请求。数字是真的，但免费强度被一套日限压着，实际能用的比字面少，先看清口径再决定用不用。 · 11-23
 - [One AI API Key：注册送 $10 额度，全模型可用，另有免费通道](https://www.aiworkhard.com/a/149) `已核实` — 独立小网关 oneaiapikey.com，官方文档写明：Google 账号注册，新账号一次性送 $10 额度，可抵扣站内全部模型，包括付费款。 · 11-23
@@ -16,9 +19,9 @@
 - [七牛云 Conatus 限时免费：实名后每天 1 亿 Token，只到 11 月 30 日](https://www.aiworkhard.com/a/146) `已核实 · 限时至 11-30` — 七牛云 1024 程序员节活动：融合模型 Conatus（模型 ID qiniu/conatus-free）限时免费开放，聚合多个顶级模型的通用能力，支持工具调用、深度思考、图像理… · 11-23
 - [packet.ai Token Factory 限时免费：12 月 16 日前免费调用三个模型，不限量、免绑卡](https://www.aiworkhard.com/a/145) `已核实 · 限时免费` — packet.ai 的 Token Factory 限时活动：免费期内三个模型的输入和输出 Token 全部免费，官方没有公布总量上限，活动页也没写限速。不是送一个额度包，而是活动… · 11-23
 - [100milionseek · DeepSeek 免费 API：每天 100M token 免卡](https://www.aiworkhard.com/a/137) `已核实 · 免卡` — 100milionseek（1亿寻宝）是一个免费的 DeepSeek API 中转：注册后拿到 API key，就能免费调用 deepseek-v4.1-flash-free 模型… · 11-17
-- [Numes · 五款模型免费实测可用：DeepSeek V4.1 Flash / Kimi K3.1 Pro / GLM 5.3 / Nemotron 3 Ultra · 兼容 Pi / OpenCode](https://www.aiworkhard.com/a/136) `已实测 · 免卡` — Numes 是个模型路由/市场：同一个模型可能有多个供应商，它实时比价格、速度、可靠性，把每次请求路由到当下能交付的源；按请求付费，也可以出租自己的算力赚钱。明确兼容 OpenCo… · 11-28
+- [Numes · 五款模型免费实测可用：DeepSeek V4.1 Flash / Kimi K3.1 Pro / GLM 5.3 / Nemotron 3 Ultra · 兼容 Pi / OpenCode](https://www.aiworkhard.com/a/136) `已实测 · 免卡` — Numes 是个模型路由/市场：同一个模型可能有多个供应商，它实时比价格、速度、可靠性，把每次请求路由到当下能交付的源；按请求付费，也可以出租自己的算力赚钱。明确兼容 OpenCo… · 11-30
 - [Telnyx Pretrial · 免卡 $25 AI 额度 + 1 个美国本地号码 · Inference / AI Assistants 可用](https://www.aiworkhard.com/a/135) `已核实 · 免卡` — Telnyx Pretrial 免卡试用：不用信用卡、不用设密码，邮箱注册后魔法链接登录，$25 AI 额度自动到账，另含 1 个美国本地号码，可用于 Telnyx 整个 AI 产… · 11-17
-- [103 个免费无审查 AI 模型：本地 Ollama 跑，不用注册](https://www.aiworkhard.com/a/134) `已核实` — 免费目录站，收录 103 个去审查（uncensored / abliterated）的开源大模型：按你的显卡显存筛选，每个模型都给 Hugging Face 链接和 Ollama… · 11-17
+- [103 个免费无审查 AI 模型：本地 Ollama 跑，不用注册](https://www.aiworkhard.com/a/134) `已核实` — 免费目录站，收录 103 个去审查（uncensored / abliterated）的开源大模型：按你的显卡显存筛选，每个模型都给 Hugging Face 链接和 Ollama… · 11-30
 - [超算互联网 · DeepSeek 每月 50000 Credits＋GLM 免费额度，需手机号实名](https://www.aiworkhard.com/a/129) `已核实 · 免卡（需实名）` — 超算互联网（scnet.cn）Token Plan 活动套餐：DeepSeek-V4.1-Flash-1017-Event 每月 50000 Credits，NodeSeek 楼主… · 11-16
 - [HeyGen Voice Turbo Free · 免费语音 API 到 11 月 30 日](https://www.aiworkhard.com/a/128) `已核实 · 限时免费（到 11/30）` — HeyGen 把自家语音模型 Voice Turbo 开成免费 API：模型名 heygen-voice-1-turbo-free，每百万字符 $0，免费到 2026 年 11 月… · 11-15
 - [Fish Audio S2.1 Pro Free · 免费语音 API 到 11 月 30 日](https://www.aiworkhard.com/a/127) `已核实 · 限时免费（到 11/30）` — Fish Audio 把自家最强的语音模型 S2.1 Pro 开成免费 API：模型名 s2.1-pro-free，83 种语言，合理使用范围内不限量、不设硬字符上限，免费到 20… · 11-15
