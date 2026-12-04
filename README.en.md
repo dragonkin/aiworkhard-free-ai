@@ -2,10 +2,11 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **50** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **51** entries
 
-### Free AI / API (50)
+### Free AI / API (51)
 
+- [Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170) `已核实 · 限时免费无限` — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推理、工具调用、1.05M 上下文；npx… · 12-04
 - [CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164) `已核实 · 免费开放` — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Arena 今天刚向所有人开放：连上 Git… · 11-30
 - [MotionGit 免费 .motion 视频模板：下载后交给 AI 助手，口播视频不用一帧帧剪](https://www.aiworkhard.com/a/163) `已核实 · 模板免费` — MotionGit 是面向 AI 视频创作的开放格式与模板协作平台。一个 .motion 文件就是一条完整、可复用的视频工程：代码级动画、画面布局、时间轴、转场、音效编排、可替换内… · 11-30
 - [Kiro“送 1 万积分”别信一半：免费档每月只有 50 积分，1 万是 $200 的 Power 档](https://www.aiworkhard.com/a/160) `已核实 · 免费档仅 50 积分` — AWS 的 Agent 式编程工具 Kiro，网上在传“送 1 万积分”。官网定价页核实：免费档 $0/月只有 50 积分，1 万积分是 $200/月 Power 档的月额度。普通… · 11-30
