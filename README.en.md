@@ -2,10 +2,11 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **52** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **53** entries
 
-### Free AI / API (52)
+### Free AI / API (53)
 
+- [Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177) `已核实 · 限时免费` — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 月 8 日到 12 月 15 日太平洋时… · 12-11
 - [GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174) `已核实 · 仅 1 家免费` — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Amazon 的 Ergo（1.1T）、阿里… · 12-07
 - [Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170) `已核实 · 限时免费无限` — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推理、工具调用、1.05M 上下文；npx… · 12-07
 - [CoArena 免费开放：两个 AI 各写一版代码，你投票挑一个开 PR；同款模型每天免费调 API](https://www.aiworkhard.com/a/164) `已核实 · 免费开放` — CoArena 是 Coasty Systems（YC S26）做的电脑智能体竞技场，首页定位是电脑操作 AI 基准与模型榜。Code Arena 今天刚向所有人开放：连上 Git… · 11-30
