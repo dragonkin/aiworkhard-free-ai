@@ -4,10 +4,11 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **53** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **54** 条
 
-### 免费AI/API大全（53 条）
+### 免费AI/API大全（54 条）
 
+- [DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180) `已核实 · 免卡` — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构建。内置两个免费模型——DeepSeek… · 12-13
 - [Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177) `已核实 · 限时免费` — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 月 8 日到 12 月 15 日太平洋时… · 12-11
 - [GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174) `已核实 · 仅 1 家免费` — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Amazon 的 Ergo（1.1T）、阿里… · 12-07
 - [Free Pi · 免费 AI 编码 CLI：DeepSeek V4.1 Flash 限时免费无限（1.05M 上下文）· 免卡 GitHub 登录](https://www.aiworkhard.com/a/170) `已核实 · 限时免费无限` — freepi.ai 的免费 AI 编码 CLI（free-pi）：终端里直连用 DeepSeek V4.1 Flash，限时「免费无限」带推理、工具调用、1.05M 上下文；npx… · 12-07
