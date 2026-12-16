@@ -2,10 +2,12 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **54** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **56** entries
 
-### Free AI / API (54)
+### Free AI / API (56)
 
+- [Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186) `已核实 · 首发四国` — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不在名单里，国内账号现在还用不了这个 Ag… · 12-16
+- [OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185) `已核实 · 免账号` — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Flash 更新到 1214 版，OpenC… · 12-16
 - [DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180) `已核实 · 免卡` — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构建。内置两个免费模型——DeepSeek… · 12-13
 - [Meta Muse Ember 1.1 限时免费：100 万上下文，免费到 12 月 15 日，坑点先看清](https://www.aiworkhard.com/a/177) `已核实 · 限时免费` — Meta 在 2026 年 12 月 8 日发布了 Muse 家族里最小、最便宜的模型 Muse Ember 1.1，并宣布限时免费：12 月 8 日到 12 月 15 日太平洋时… · 12-11
 - [GigaChat 4 × Ergo × Qwen4 对比：708B 免费托管、1.1T 代码巨兽、35B 端侧新王](https://www.aiworkhard.com/a/174) `已核实 · 仅 1 家免费` — 2026 年 11 月 26 日到 12 月 4 日，九天里连发三个万亿级开源权重模型：Sber 的 GigaChat 4（708B）、Amazon 的 Ergo（1.1T）、阿里… · 12-07
