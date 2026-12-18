@@ -4,10 +4,13 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **56** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **59** 条
 
-### 免费AI/API大全（56 条）
+### 免费AI/API大全（59 条）
 
+- [Malibu 免费 API：每天 100 万 Token 免卡，GitHub 登录领，免费走社区 Mac 池](https://www.aiworkhard.com/a/191) `已核实 · 每天1M免卡` — Malibu 是 OpenAI/Anthropic 双兼容的模型路由器，官方文档明文：GitHub 登录或 instant email key 账号，每天 1,000,000 免费… · 12-18
+- [ScaleDown 免费 API：12 月五模型免费，另有 5000 万 Token 起始额度免卡](https://www.aiworkhard.com/a/190) `已核实 · 12月免费免卡` — ScaleDown 不是通用聊天大模型，而是五个单任务模型：Classify（分类）、Extract（抽取）、Toolcall（选工具）、Summarize（摘要）、Compres… · 12-18
+- [Vaaya 免费 API：每天 20 万 Token 免卡，DeepSeek V4 Flash + GPT-OSS 120B，但中国大陆不可用](https://www.aiworkhard.com/a/188) `已核实 · 免卡（大陆不可用）` — Vaaya 是面向 AI agent 的钱包/工具平台，免费档给一把 OpenAI 兼容 API Key：每天 200,000 Token、30 次请求/分钟，四个开源模型共用额度… · 12-17
 - [Gemini agent 免费推出：一个持续对话办事、晨间简报，首发四国不含中国](https://www.aiworkhard.com/a/186) `已核实 · 首发四国` — 先说清地区：Google 2026-12-14 发布的新 Gemini agent 免费推出，但首发只有美国、加拿大、澳大利亚、韩国，中国不在名单里，国内账号现在还用不了这个 Ag… · 12-16
 - [OpenCode · DeepSeek V4.1 Flash 1214 限时免费：免账号免 Key、200K 上下文，只能客户端内用](https://www.aiworkhard.com/a/185) `已核实 · 免账号` — OpenCode 是开源 AI 编程 agent（桌面/终端/手机都能用）。DeepSeek 官方 2026-12-14 把 V4.1 Flash 更新到 1214 版，OpenC… · 12-16
 - [DevEco Code · 华为终端 AI 编程免费送模型：DeepSeek V4.1 Flash + GLM-5.3，登录华为账号直接用](https://www.aiworkhard.com/a/180) `已核实 · 免卡` — DevEco Code 是华为基于 OpenCode 做的终端 AI 编程 agent，面向鸿蒙开发，通用写代码也能用：读工程、改代码、跑构建。内置两个免费模型——DeepSeek… · 12-13
