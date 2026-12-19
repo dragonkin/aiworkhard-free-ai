@@ -2,10 +2,11 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **59** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **60** entries
 
-### Free AI / API (59)
+### Free AI / API (60)
 
+- [TimesFM 3.0 免费开源预测模型：Google 零样本多变量时序预测，权重仅限非商用](https://www.aiworkhard.com/a/194) `已核实 · 开源非商用权重` — TimesFM 是 Google Research 的时序预测基础模型（给一串历史数字、直接预测未来走势，不用为每个任务单独训练），仓库 36.5k stars。最新 3.0 新增… · 12-19
 - [Malibu 免费 API：每天 100 万 Token 免卡，GitHub 登录领，免费走社区 Mac 池](https://www.aiworkhard.com/a/191) `已核实 · 每天1M免卡` — Malibu 是 OpenAI/Anthropic 双兼容的模型路由器，官方文档明文：GitHub 登录或 instant email key 账号，每天 1,000,000 免费… · 12-18
 - [ScaleDown 免费 API：12 月五模型免费，另有 5000 万 Token 起始额度免卡](https://www.aiworkhard.com/a/190) `已核实 · 12月免费免卡` — ScaleDown 不是通用聊天大模型，而是五个单任务模型：Classify（分类）、Extract（抽取）、Toolcall（选工具）、Summarize（摘要）、Compres… · 12-18
 - [Vaaya 免费 API：每天 20 万 Token 免卡，DeepSeek V4 Flash + GPT-OSS 120B，但中国大陆不可用](https://www.aiworkhard.com/a/188) `已核实 · 免卡（大陆不可用）` — Vaaya 是面向 AI agent 的钱包/工具平台，免费档给一把 OpenAI 兼容 API Key：每天 200,000 Token、30 次请求/分钟，四个开源模型共用额度… · 12-17
