@@ -4,10 +4,13 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **60** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **63** 条
 
-### 免费AI/API大全（60 条）
+### 免费AI/API大全（63 条）
 
+- [Regolo 免费 API：30 天每天 100 万 Token 免卡，GLM-5.3、DeepSeek V4.1 全 Core 模型可用](https://www.aiworkhard.com/a/200) `已核实 · 免卡` — Regolo 是意大利 Seeweb 运营的欧盟托管推理 API，主打零数据留存（ZDR，请求不落盘）。官网定价页明文 30 天免费试用：免绑卡、全部 Core 模型可用、每天 1… · 12-21
+- [INTELLECT-4 免费 API：284B 开源模型上 OpenRouter，1M 上下文、每天 50 次免卡](https://www.aiworkhard.com/a/199) `已核实 · 免卡` — INTELLECT-4 是 Prime Intellect 2026-12-18 发布的开源模型：284B 总参数、13B 激活的 MoE（混合专家），基于 DeepSeek-V4… · 12-21
+- [Rime 免费语音 API：每月 $50 用量免卡，约 1,666 分钟 Mist v3 合成](https://www.aiworkhard.com/a/197) `已核实 · 每月免费免卡` — Rime 是面向电话语音 agent 的语音模型厂商，定价页明文 Free $0/mo、No card required（免绑卡）：每月 $50 用量、每月续额不结转，四个模型全含… · 12-20
 - [TimesFM 3.0 免费开源预测模型：Google 零样本多变量时序预测，权重仅限非商用](https://www.aiworkhard.com/a/194) `已核实 · 开源非商用权重` — TimesFM 是 Google Research 的时序预测基础模型（给一串历史数字、直接预测未来走势，不用为每个任务单独训练），仓库 36.5k stars。最新 3.0 新增… · 12-19
 - [Malibu 免费 API：每天 100 万 Token 免卡，GitHub 登录领，免费走社区 Mac 池](https://www.aiworkhard.com/a/191) `已核实 · 每天1M免卡` — Malibu 是 OpenAI/Anthropic 双兼容的模型路由器，官方文档明文：GitHub 登录或 instant email key 账号，每天 1,000,000 免费… · 12-18
 - [ScaleDown 免费 API：12 月五模型免费，另有 5000 万 Token 起始额度免卡](https://www.aiworkhard.com/a/190) `已核实 · 12月免费免卡` — ScaleDown 不是通用聊天大模型，而是五个单任务模型：Classify（分类）、Extract（抽取）、Toolcall（选工具）、Summarize（摘要）、Compres… · 12-18
