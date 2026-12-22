@@ -2,10 +2,11 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **63** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **64** entries
 
-### Free AI / API (63)
+### Free AI / API (64)
 
+- [Deepgram 免费 API：注册送 $200 额度免卡不过期，约 43,000 分钟语音转文字](https://www.aiworkhard.com/a/202) `已核实 · 免卡` — Deepgram 是语音 AI API：语音转文字（STT）、文字转语音（TTS）、语音 agent 三条线。官网定价页明文 Pay as you go 档：免费 $200 额度、… · 12-22
 - [Regolo 免费 API：30 天每天 100 万 Token 免卡，GLM-5.3、DeepSeek V4.1 全 Core 模型可用](https://www.aiworkhard.com/a/200) `已核实 · 免卡` — Regolo 是意大利 Seeweb 运营的欧盟托管推理 API，主打零数据留存（ZDR，请求不落盘）。官网定价页明文 30 天免费试用：免绑卡、全部 Core 模型可用、每天 1… · 12-21
 - [INTELLECT-4 免费 API：284B 开源模型上 OpenRouter，1M 上下文、每天 50 次免卡](https://www.aiworkhard.com/a/199) `已核实 · 免卡` — INTELLECT-4 是 Prime Intellect 2026-12-18 发布的开源模型：284B 总参数、13B 激活的 MoE（混合专家），基于 DeepSeek-V4… · 12-21
 - [Rime 免费语音 API：每月 $50 用量免卡，约 1,666 分钟 Mist v3 合成](https://www.aiworkhard.com/a/197) `已核实 · 每月免费免卡` — Rime 是面向电话语音 agent 的语音模型厂商，定价页明文 Free $0/mo、No card required（免绑卡）：每月 $50 用量、每月续额不结转，四个模型全含… · 12-20
