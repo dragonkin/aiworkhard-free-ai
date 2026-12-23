@@ -4,10 +4,13 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **64** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **67** 条
 
-### 免费AI/API大全（64 条）
+### 免费AI/API大全（67 条）
 
+- [Inola 免费 API：每月 3 万篇文档免卡，不生成文本、专做分类判定和提示注入检测](https://www.aiworkhard.com/a/207) `已核实 · 免卡` — Inola 是卢森堡团队的专用小模型 API，和聊天模型完全不同：它不生成文本，而是对给定文档回答带概率的结构化判定——Decider 做分类/路由判定、Cordon 做提示注入检… · 12-23
+- [Plugsky 免费 API：每天 100 次、5 万 Token 免卡，OpenAI 兼容但只有自家小模型](https://www.aiworkhard.com/a/206) `已核实 · 免卡` — Plugsky 是 OpenAI 兼容的模型 API 网关，定价页明文 Free $0、免绑卡、不是倒计时试用。2026-11-02 后注册的新账号口径：每天 100 次请求、50… · 12-23
+- [You.com 免费搜索 API：送 $100 额度免卡，另有每天 100 次免费查询给 agent 用](https://www.aiworkhard.com/a/205) `已核实 · 免费额度` — You.com 的开发者 API 是给 AI agent 用的联网搜索层：Web Search（网页+新闻一次查）、Extract（网页抽正文）、Answer（带引用合成答案）、R… · 12-23
 - [Deepgram 免费 API：注册送 $200 额度免卡不过期，约 43,000 分钟语音转文字](https://www.aiworkhard.com/a/202) `已核实 · 免卡` — Deepgram 是语音 AI API：语音转文字（STT）、文字转语音（TTS）、语音 agent 三条线。官网定价页明文 Pay as you go 档：免费 $200 额度、… · 12-22
 - [Regolo 免费 API：30 天每天 100 万 Token 免卡，GLM-5.3、DeepSeek V4.1 全 Core 模型可用](https://www.aiworkhard.com/a/200) `已核实 · 免卡` — Regolo 是意大利 Seeweb 运营的欧盟托管推理 API，主打零数据留存（ZDR，请求不落盘）。官网定价页明文 30 天免费试用：免绑卡、全部 Core 模型可用、每天 1… · 12-21
 - [INTELLECT-4 免费 API：284B 开源模型上 OpenRouter，1M 上下文、每天 50 次免卡](https://www.aiworkhard.com/a/199) `已核实 · 免卡` — INTELLECT-4 是 Prime Intellect 2026-12-18 发布的开源模型：284B 总参数、13B 激活的 MoE（混合专家），基于 DeepSeek-V4… · 12-21
