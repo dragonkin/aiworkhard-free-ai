@@ -2,10 +2,12 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **67** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **69** entries
 
-### Free AI / API (67)
+### Free AI / API (69)
 
+- [Keenable 免费搜索 API：每月 10 万次免卡，无 Key 也能调、给 agent 联网用](https://www.aiworkhard.com/a/209) `已核实 · 免卡` — Keenable 是给 AI agent 用的网页搜索 API，自建爬虫、索引和排名，提供 Search（搜索）、Fetch（抓页正文）、MCP、CLI 和 agent skill… · 12-24
+- [Inferaft 免费 API：每天 500 万 Token 免卡，DeepSeek V4.1 Flash 限时到 2027-03-30](https://www.aiworkhard.com/a/208) `已核实 · 免卡` — Inferaft 是给编程 agent 用的开放模型 API 网关，一个 Key 同时讲 OpenAI Chat Completions、OpenAI Responses 和 An… · 12-24
 - [Inola 免费 API：每月 3 万篇文档免卡，不生成文本、专做分类判定和提示注入检测](https://www.aiworkhard.com/a/207) `已核实 · 免卡` — Inola 是卢森堡团队的专用小模型 API，和聊天模型完全不同：它不生成文本，而是对给定文档回答带概率的结构化判定——Decider 做分类/路由判定、Cordon 做提示注入检… · 12-23
 - [Plugsky 免费 API：每天 100 次、5 万 Token 免卡，OpenAI 兼容但只有自家小模型](https://www.aiworkhard.com/a/206) `已核实 · 免卡` — Plugsky 是 OpenAI 兼容的模型 API 网关，定价页明文 Free $0、免绑卡、不是倒计时试用。2026-11-02 后注册的新账号口径：每天 100 次请求、50… · 12-23
 - [You.com 免费搜索 API：送 $100 额度免卡，另有每天 100 次免费查询给 agent 用](https://www.aiworkhard.com/a/205) `已核实 · 免费额度` — You.com 的开发者 API 是给 AI agent 用的联网搜索层：Web Search（网页+新闻一次查）、Extract（网页抽正文）、Answer（带引用合成答案）、R… · 12-23
