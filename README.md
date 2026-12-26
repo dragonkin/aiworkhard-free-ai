@@ -4,10 +4,13 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **71** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **74** 条
 
-### 免费AI/API大全（71 条）
+### 免费AI/API大全（74 条）
 
+- [Voyage AI 免费向量 API：每模型前 2 亿 Token 免费，嵌入+重排给 RAG 用](https://www.aiworkhard.com/a/217) `已核实 · 免卡起步` — Voyage AI（MongoDB 旗下）专做文本嵌入（embedding，把文字转成向量供语义检索）和重排（rerank，对初步检索结果精排），是 RAG 流水线里最常见的付费环… · 12-26
+- [Reducto 免费文档 API：注册送 $150 免卡，r-1 mini 解析约 15 万页给 RAG 用](https://www.aiworkhard.com/a/216) `已核实 · 免卡` — Reducto 是文档解析 API，把 PDF、扫描件、表格、演示文稿转成带版式、表格和坐标引用的结构化 JSON，喂给 RAG 和 agent；另有 Extract（按 sche… · 12-26
+- [Speechmatics 免费语音 API：注册送 $100 免卡，Melia 1 约 416 小时转写、55+ 语言](https://www.aiworkhard.com/a/215) `已核实 · 免卡` — Speechmatics 是英国的语音转文字 API，录音文件转写、实时流式转写、语音 agent 和文字转语音一套。官网定价页明文：新账号送 $100 免费额度、免绑卡，注册拿 … · 12-26
 - [AssemblyAI 免费语音 API：注册送 $50 免卡不过期，约 185 小时录音转文字](https://www.aiworkhard.com/a/212) `已核实 · 免卡` — AssemblyAI 是语音转文字 API，录音文件转写、实时流式转写、语音理解和流式 TTS 一套。官方文档明文：新账号送 $50 免费额度、免绑卡，注册拿 Key 立即可调；额… · 12-25
 - [GrexLabs 免费 API：21 个 :free 模型免注册免 Key 直调，DeepSeek V4 / Kimi K4 都在内](https://www.aiworkhard.com/a/211) `已核实 · 免卡免Key` — GrexLabs 是印度团队的模型网关，一个 OpenAI 兼容端点后面挂 304 个模型、30+ 供应商，同时接受 OpenAI、Anthropic、Gemini 三种请求格式。… · 12-25
 - [Keenable 免费搜索 API：每月 10 万次免卡，无 Key 也能调、给 agent 联网用](https://www.aiworkhard.com/a/209) `可用·免卡` — Keenable 是给 AI agent 用的网页搜索 API，自建爬虫、索引和排名，提供 Search（搜索）、Fetch（抓页正文）、MCP、CLI 和 agent skill… · 12-24
