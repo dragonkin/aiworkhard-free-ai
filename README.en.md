@@ -2,10 +2,12 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **74** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **76** entries
 
-### Free AI / API (74)
+### Free AI / API (76)
 
+- [dl.new 免费编码额度：每周 1000 万 DeepSeek Token 免卡，约 100–130 次 agent 请求](https://www.aiworkhard.com/a/222) `已核实 · 免卡` — dl.new 是给编码 agent 用的模型路由：Free 档 $0、免绑卡、GitHub 登录，每周 10M（1000 万）DeepSeek V4.1 Flash Token，周… · 12-28
+- [CLōD 免费多模态 API：每天 50 次文本+5 张图+3 条视频免卡，单次上限 8K 输入](https://www.aiworkhard.com/a/221) `已核实 · 免卡` — CLōD 是把文本、视觉、图片、视频、语音、转写、向量放在同一把 Key、同一余额下的 OpenAI 兼容 API。官网定价页明文：Free Usage $0 每日免费——免费文本… · 12-28
 - [Voyage AI 免费向量 API：每模型前 2 亿 Token 免费，嵌入+重排给 RAG 用](https://www.aiworkhard.com/a/217) `已核实 · 免卡起步` — Voyage AI（MongoDB 旗下）专做文本嵌入（embedding，把文字转成向量供语义检索）和重排（rerank，对初步检索结果精排），是 RAG 流水线里最常见的付费环… · 12-26
 - [Reducto 免费文档 API：注册送 $150 免卡，r-1 mini 解析约 15 万页给 RAG 用](https://www.aiworkhard.com/a/216) `已核实 · 免卡` — Reducto 是文档解析 API，把 PDF、扫描件、表格、演示文稿转成带版式、表格和坐标引用的结构化 JSON，喂给 RAG 和 agent；另有 Extract（按 sche… · 12-26
 - [Speechmatics 免费语音 API：注册送 $100 免卡，Melia 1 约 416 小时转写、55+ 语言](https://www.aiworkhard.com/a/215) `已核实 · 免卡` — Speechmatics 是英国的语音转文字 API，录音文件转写、实时流式转写、语音 agent 和文字转语音一套。官网定价页明文：新账号送 $100 免费额度、免绑卡，注册拿 … · 12-26
