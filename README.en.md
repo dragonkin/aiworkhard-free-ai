@@ -2,10 +2,12 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **78** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **80** entries
 
-### Free AI / API (78)
+### Free AI / API (80)
 
+- [MixRoute 免费 API：新号送 $5 额度免卡，250+ 模型零加价但充值前只能用免费模型](https://www.aiworkhard.com/a/233) `已核实 · 免卡` — MixRoute 是模型聚合网关：一个 OpenAI 兼容 Key 调 250+ 模型（OpenAI、Anthropic、Google、DeepSeek、xAI、Kimi、GLM … · 12-30
+- [CodeRabbit 免费代码审查：个人 GitHub 每月送 $50 额度免卡，私有仓也能审](https://www.aiworkhard.com/a/231) `已核实 · 免卡` — CodeRabbit 是 AI 代码审查工具，2026-12-28 上线 Individual Developer：个人 GitHub 账号每月免费 50 个 Carrot 额度（… · 12-30
 - [AMD Token Factory 免费 API（中国站）：每日额度零点重置，DeepSeek/GLM 双协议免卡](https://www.aiworkhard.com/a/230) `已核实 · 免卡` — AMD Radeon Cloud 中国站的 Token Factory 把一批模型托管在 Radeon GPU 上对外提供 API：不用开 GPU 实例、不消耗云算力积分、免绑卡，… · 12-29
 - [OrcaRouter 免费 API：每天 50 次 DeepSeek/GLM 免卡，-free 后缀别写错](https://www.aiworkhard.com/a/228) `已核实 · 免卡` — OrcaRouter 是零加价的模型路由网关：200+ 模型、40+ 供应商、一个 OpenAI 兼容端点，付费 Token 按供应商官网价收、路由费 $0。免费部分分两层：一是常… · 12-29
 - [dl.new 免费编码额度：每周 1000 万 DeepSeek Token 免卡，约 100–130 次 agent 请求](https://www.aiworkhard.com/a/222) `已核实 · 免卡` — dl.new 是给编码 agent 用的模型路由：Free 档 $0、免绑卡、GitHub 登录，每周 10M（1000 万）DeepSeek V4.1 Flash Token，周… · 12-28
