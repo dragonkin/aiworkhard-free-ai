@@ -2,10 +2,14 @@
 
 > Free AI models & APIs · curated by **AI很忙 (AI Hustle)**.
 > Full multi-category list: [aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **81** entries
+> Live site: **[AI很忙](https://www.aiworkhard.com/)** · **85** entries
 
-### Free AI / API (81)
+### Free AI / API (85)
 
+- [Zapier MCP 免费到 1 月 5 日：1 万+ 应用让 agent 直接操作，之后每次成功调用扣 1 task](https://www.aiworkhard.com/a/238) `已核实 · 免卡` — 先给时间线：Zapier 官网定价页写明，Zapier MCP 的工具调用免费到 2027 年 1 月 5 日美东时间中午，换算成北京时间是 1 月 6 日凌晨 1 点；之后每次成… · 01-01
+- [Sybil 免费 API 最后一天：107 个开源模型全免费，北京时间 1 月 2 日凌晨 1 点截止](https://www.aiworkhard.com/a/237) `限时免费 · 今日截止` — 倒计时先说清：Sybil 官网定价页写明，全部用量免费到 2027 年 1 月 1 日太平洋时间上午 9 点，换算成北京时间是 1 月 2 日凌晨 1 点。也就是说今天（1 月 1… · 01-01
+- [Bright Data MCP 免费档：每月 5,000 次免卡，但官方两处说法对不上](https://www.aiworkhard.com/a/236) `已核实 · 免卡` — 先说我核实到的矛盾，这决定了这篇的结论。Bright Data 官方 GitHub 仓库写：免费档每月 5,000 次、免绑卡，额度用完请求就停、不会有意外扣费。但它官方计费文档的… · 12-31
+- [Epochal 免费搜索 API 实测：不注册每天 200 次，注册每月送 $10 免卡](https://www.aiworkhard.com/a/235) `已核实 · 免卡` — 先说实测结果：2026-12-31 我没有注册、没有填任何 Key，只按官方文档把请求头写成 x-api-key: keyless，POST 到 Epochal 的搜索接口，1.4… · 12-31
 - [Adaption 免费额度实测：每月 100 credits、账号里却有 1000，做微调数据集够不够](https://www.aiworkhard.com/a/234) `已核实 · 免卡` — 先说我最在意的反差：Adaption 免费套餐写的是 $0、每月 100 free credits、1 个席位，可我 2026-12-30 实测的账号余额是 1000 credit… · 12-30
 - [MixRoute 免费 API：新号送 $5 额度免卡，250+ 模型零加价但充值前只能用免费模型](https://www.aiworkhard.com/a/233) `已核实 · 免卡` — MixRoute 是模型聚合网关：一个 OpenAI 兼容 Key 调 250+ 模型（OpenAI、Anthropic、Google、DeepSeek、xAI、Kimi、GLM … · 12-30
 - [CodeRabbit 免费代码审查：个人 GitHub 每月送 $50 额度免卡，私有仓也能审](https://www.aiworkhard.com/a/231) `已核实 · 免卡` — CodeRabbit 是 AI 代码审查工具，2026-12-28 上线 Individual Developer：个人 GitHub 账号每月免费 50 个 Carrot 额度（… · 12-30
@@ -45,7 +49,7 @@
 - [One AI API Key：注册送 $10 额度，全模型可用，另有免费通道](https://www.aiworkhard.com/a/149) `可用` — 独立小网关 oneaiapikey.com，官方文档写明：Google 账号注册，新账号一次性送 $10 额度，可抵扣站内全部模型，包括付费款。 · 11-23
 - [AnyAPI.ai 免费档：每天 10 万 AnyTokens，免绑卡，注意计价口径](https://www.aiworkhard.com/a/148) `可用` — 聚合接口站，一个 Key 调用多家模型。官网定价页明确写了 Free 档 $0/月、每天 100K AnyTokens、免绑卡。 · 11-23
 - [讯飞星辰 Spark-X2.6 免费领 10 亿 Token：新老用户都能领，31 天有效](https://www.aiworkhard.com/a/147) `可用` — 科大讯飞星辰 MaaS 平台的活动：Spark-X2.6 模型免费额度开放领取，官网首页明确写了零门槛领取 10 亿 tokens。注意 10 亿是总量、不是每天的额度，且只限 S… · 11-23
-- [七牛云 Conatus 限时免费：实名后每天 1 亿 Token，延至 12 月 31 日](https://www.aiworkhard.com/a/146) `限时活动` — 七牛云 1024 程序员节活动：融合模型 Conatus（模型 ID qiniu/conatus-free）限时免费开放，聚合多个顶级模型的通用能力，支持工具调用、深度思考、图像理… · 11-23
+- [七牛云 Conatus 限时免费：实名后每天 1 亿 Token（活动已结束）](https://www.aiworkhard.com/a/146) `限时活动` — 【活动已于 2026 年 12 月 31 日结束，本文保留作记录】七牛云 1024 程序员节活动：融合模型 Conatus（模型 ID qiniu/conatus-free）限时免… · 01-01
 - [packet.ai Token Factory 限时免费：12 月 16 日前免费调用三个模型，不限量、免绑卡](https://www.aiworkhard.com/a/145) `限时活动` — packet.ai 的 Token Factory 限时活动：免费期内三个模型的输入和输出 Token 全部免费，官方没有公布总量上限，活动页也没写限速。不是送一个额度包，而是活动… · 11-23
 - [100milionseek · DeepSeek 免费 API：每天 100M token 免卡](https://www.aiworkhard.com/a/137) `可用·免卡` — 100milionseek（1亿寻宝）是一个免费的 DeepSeek API 中转：注册后拿到 API key，就能免费调用 deepseek-v4.1-flash-free 模型… · 11-17
 - [Numes · 五款模型免费实测可用：DeepSeek V4.1 Flash / Kimi K3.1 Pro / GLM 5.3 / Nemotron 3 Ultra · 兼容 Pi / OpenCode](https://www.aiworkhard.com/a/136) `可用·免卡` — Numes 是个模型路由/市场：同一个模型可能有多个供应商，它实时比价格、速度、可靠性，把每次请求路由到当下能交付的源；按请求付费，也可以出租自己的算力赚钱。明确兼容 OpenCo… · 11-30
@@ -65,7 +69,7 @@
 - [DeepSeek V4.1 Flash 1017 未经审查版 · 限时免费（unrestricted.sh）](https://www.aiworkhard.com/a/111) `限时活动` — unrestricted.sh 上的 DeepSeek V4.1 Flash 1017 去审查版：去掉了拒绝行为，支持推理（reasoning_content 返回）、流式输出和工… · 11-09
 - [APInex · DeepSeek V4 Pro 免费（每天 20M Token）](https://www.aiworkhard.com/a/99) `可用·免卡` — API 聚合网关 APInex（apinex.bond）的免费层：一个 Key、一个 Base URL 就能调全部模型，同时兼容 OpenAI 和 Anthropic 两种协议。本… · 11-09
 - [Infron / OneRouter · Qwen3.8 27B 去审查版（需预存 $5）](https://www.aiworkhard.com/a/98) `可用·需绑卡` — 模型聚合平台 Infron（infron.ai）的两个 :free 模型：Qwen3.8 27B Uncensored 与 Qwen3.8 27B Abliterated Cybe… · 11-09
-- [七牛云 Conatus · 每天 1 亿 Token（延至 12/31）](https://www.aiworkhard.com/a/48) `限时活动` — 七牛云的融合模型活动：实名用户每天 1 亿 Token 免费额度，100 万上下文，活动只到 2026 年 12 月 31 日。 · 11-09
+- [七牛云 Conatus · 每天 1 亿 Token（活动已结束）](https://www.aiworkhard.com/a/48) `限时活动` — 【活动已于 2026 年 12 月 31 日结束，本文保留作记录】七牛云的融合模型活动：实名用户每天 1 亿 Token 免费额度，100 万上下文，活动只到 2026 年 12 … · 01-01
 - [Inception Labs · 新账号 1 亿免费 Token](https://www.aiworkhard.com/a/47) `可用·免卡` — 做扩散语言模型 Mercury 的平台，官方文档写明每个新账号含 1 亿免费 Token，不用填付款信息。 · 11-09
 - [Pollinations.ai · 首个 Key 送 Pollen 生图](https://www.aiworkhard.com/a/46) `可用·免卡` — 主打免费生成的 API 平台：注册后首个 API Key 有 Pollen 奖励，做任务还能再领，FLUX schnell 生图很便宜。 · 11-09
 - [OVHcloud AI Endpoints · SDXL 免费生图](https://www.aiworkhard.com/a/45) `可用·免卡` — OVHcloud 的模型端点目录里，SDXL base 1.0 标为免费，可先匿名试，也可建项目拿更高限速。 · 11-09
