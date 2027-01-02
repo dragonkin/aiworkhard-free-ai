@@ -4,10 +4,12 @@
 
 > 免费AI模型/API精选 · 资料整理自 **AI很忙**。
 > 完整清单（全部分类）见主仓库：[aiworkhard-free-resources](https://github.com/dragonkin/aiworkhard-free-resources)
-> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **85** 条
+> 主站：**[AI很忙](https://www.aiworkhard.com/)** · 本仓收录 **87** 条
 
-### 免费AI/API大全（85 条）
+### 免费AI/API大全（87 条）
 
+- [ZCode 免费 1 亿 GLM-5.4 Token：1 月 4 日 9 点清零，只能在客户端里用](https://www.aiworkhard.com/a/240) `限时 · 以客户端弹窗为准` — 1 亿这个数字先泼一盆冷水：它不是能拿去任何工具里花的通用 API 额度，只能在智谱 ZCode 官方客户端的 Start Plan 里、选 GLM-5.4 时消耗，而且北京时间 … · 01-02
+- [七牛云 Conatus 免费延期到 1 月 31 日：每天 1 亿 Token 还在，充 100 元变 10 亿值不值](https://www.aiworkhard.com/a/239) `已核实 · 需实名` — 先说变化，这也是我今天重写一篇的原因：七牛云 Conatus 原定 2026 年 12 月 31 日结束，我 2027 年 1 月 2 日打开官网活动页，结束时间已经改成 2027… · 01-02
 - [Zapier MCP 免费到 1 月 5 日：1 万+ 应用让 agent 直接操作，之后每次成功调用扣 1 task](https://www.aiworkhard.com/a/238) `已核实 · 免卡` — 先给时间线：Zapier 官网定价页写明，Zapier MCP 的工具调用免费到 2027 年 1 月 5 日美东时间中午，换算成北京时间是 1 月 6 日凌晨 1 点；之后每次成… · 01-01
 - [Sybil 免费 API 最后一天：107 个开源模型全免费，北京时间 1 月 2 日凌晨 1 点截止](https://www.aiworkhard.com/a/237) `限时免费 · 今日截止` — 倒计时先说清：Sybil 官网定价页写明，全部用量免费到 2027 年 1 月 1 日太平洋时间上午 9 点，换算成北京时间是 1 月 2 日凌晨 1 点。也就是说今天（1 月 1… · 01-01
 - [Bright Data MCP 免费档：每月 5,000 次免卡，但官方两处说法对不上](https://www.aiworkhard.com/a/236) `已核实 · 免卡` — 先说我核实到的矛盾，这决定了这篇的结论。Bright Data 官方 GitHub 仓库写：免费档每月 5,000 次、免绑卡，额度用完请求就停、不会有意外扣费。但它官方计费文档的… · 12-31
